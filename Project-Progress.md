@@ -12,6 +12,7 @@ Welcome to the Group5Capstone_Project wiki!
 ## Joe:
 - Clean of olympic data from the olympic_results.csv file
 
+
 ## Brett:
 - Look for Regression models used for handling skewed data- models that are already implemented (R, Python)
 
